@@ -1,0 +1,27 @@
+#This project is Based on Ollama 3.2 Latest 
+
+
+
+numpy==1.26.4
+streamlit==1.32.0
+scikit-learn==1.4.0
+langchain==0.3.0
+langchain-community==0.3.0
+langchain-huggingface==0.0.3
+langchain-ollama==0.1.2
+langchain-core==0.3.0
+pydantic==2.6.4
+
+
+
+
+this project works on a custom model files and changed parameters within the Ollama
+
+steps:
+1.make sure 'ollama serve' is running in background
+2.setup the environment variables in powershell for current user as RemoteSigned
+3.setup virtual environment '.\.venv\Scripts\activate '
+4.create a new ollama model using modelfile as command 'ollama create modelname -f modelfile'
+
+5.run the model using ollama serve is running and use the code 
+
