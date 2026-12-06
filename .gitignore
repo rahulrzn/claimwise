@@ -1,1 +1,4 @@
 temp_files/
+__pycache__/
+embeddings.npy
+chunks.pkl

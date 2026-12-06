@@ -1,12 +1,11 @@
-hello fellow coders/HR
-this claimwise-AI can be run by first downloading ollama models - miniphi3 For semantic embedding , and ollama all-minilm:l6-v2 for processing 
+Open Ollama or run ollama serve in another terminal. From the repository root in PowerShell, run:
 
-this project works on a custom model files and changed parameters within the Ollama
-0. the source is present in hackrag ,which is the most stable running code of it 
-1. and make sure the modelfile command is run to create a new version of ollama for minilm:l6-v2
-steps:
-1.make sure 'ollama serve' is running in background
-2.setup the environment variables in powershell for current user as RemoteSigned
-3.setup virtual environment '.\.venv\Scripts\activate '
-4.create a new ollama model using modelfile as command 'ollama create modelname -f modelfile'
-5.run the model using ollama serve is running and use the code 
+ollama pull phi3:mini
+uv venv --python 3.11 .venv
+uv pip install --python .\.venv\Scripts\python.exe -r HACKRAG\requirements.txt
+Set-Location HACKRAG
+..\.venv\Scripts\python.exe -m streamlit run main.py
+
+Open http://localhost:8501. Choose Document Chat for files such as a resume and select Index documents.
+Choose Insurance Review for policy files and select Index policies.
+The first indexing run downloads all-MiniLM-L6-v2 from Hugging Face if it is not cached.
